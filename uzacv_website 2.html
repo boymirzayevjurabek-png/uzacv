@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b18">
+  <title>uzacv — Social links</title>
+  <style>
+    *{box-sizing:border-box} 
+    body{margin:0;min-height:100vh;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:#fff;background:#090b18;overflow-x:hidden;display:grid;place-items:center;padding:28px}
+    .glow{position:fixed;width:420px;height:420px;border-radius:50%;filter:blur(100px);opacity:.34;z-index:-1;animation:drift 12s ease-in-out infinite alternate}
+    .g1{background:#7c3aed;top:-150px;left:-100px}.g2{background:#06b6d4;right:-150px;bottom:-160px;animation-delay:-5s}
+    @keyframes drift{to{transform:translate(80px,60px) scale(1.2)}}
+    .card{width:min(100%,470px);padding:34px 26px 24px;border:1px solid #ffffff20;border-radius:30px;background:linear-gradient(145deg,#171a31eF,#101426eF);box-shadow:0 24px 90px #0008;backdrop-filter:blur(18px);text-align:center;animation:rise .8s ease both}
+    @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+    .logo{width:88px;height:88px;margin:0 auto 18px;border-radius:27px;display:grid;place-items:center;font-size:38px;font-weight:900;letter-spacing:-3px;background:linear-gradient(135deg,#8b5cf6,#06b6d4);box-shadow:0 10px 35px #7c3aed66;animation:pulse 3s ease-in-out infinite}
+    @keyframes pulse{50%{box-shadow:0 10px 48px #06b6d477;transform:translateY(-3px)}}
+    h1{font-size:34px;letter-spacing:1px;margin:0}.dot{color:#22d3ee}
+    .tag{margin:10px 0 25px;color:#aeb6d1;font-size:14px;letter-spacing:.5px}
+    .links{display:grid;gap:13px}
+    a.link{display:flex;align-items:center;gap:14px;padding:16px 17px;text-decoration:none;color:#fff;border:1px solid #ffffff1c;border-radius:17px;background:#ffffff0a;transition:.25s ease;text-align:left}
+    a.link:hover{transform:translateY(-4px);border-color:#8b5cf6;background:#ffffff14;box-shadow:0 12px 30px #0004}
+    .ico{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;font-size:21px;flex:none}
+    .tg{background:#229ed91f}.ig{background:#e1306c22}
+    .txt{flex:1}.txt strong{display:block;font-size:15px}.txt small{display:block;margin-top:3px;color:#aeb6d1;font-size:12px}
+    .arrow{color:#aeb6d1;font-size:22px}
+    footer{margin-top:25px;color:#747d9c;font-size:11px;letter-spacing:1.4px}
+    @media(max-width:380px){.card{padding:28px 18px}h1{font-size:30px}}
+  </style>
+</head>
+<body>
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <main class="card">
+    <div class="logo">U.</div>
+    <h1>uzacv<span class="dot">.</span></h1>
+    <p class="tag">MY SOCIAL MEDIA WORLD</p>
+    <nav class="links" aria-label="Ijtimoiy tarmoqlar">
+      <a class="link" href="https://t.me/uzacv" target="_blank" rel="noopener noreferrer">
+        <span class="ico tg">✈️</span><span class="txt"><strong>Telegram profil</strong><small>@uzacv</small></span><span class="arrow">›</span>
+      </a>
+      <a class="link" href="https://t.me/uzvsw" target="_blank" rel="noopener noreferrer">
+        <span class="ico tg">📢</span><span class="txt"><strong>Telegram kanal</strong><small>@uzvsw</small></span><span class="arrow">›</span>
+      </a>
+      <a class="link" href="https://www.instagram.com/bm1zev/" target="_blank" rel="noopener noreferrer">
+        <span class="ico ig">◎</span><span class="txt"><strong>Instagram</strong><small>@bm1zev</small></span><span class="arrow">›</span>
+      </a>
+    </nav>
+    <footer>© 2026 UZACV · ALL RIGHTS RESERVED</footer>
+  </main>
+</body>
+</html>
